@@ -1,0 +1,15 @@
+# Environments
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output and temporary files
+output/reels/*.mp4
+output/reels/*.mov
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+[Global Vivarium & Planterior Inspiration Collection Data]
+Date: 2026-03-25
+
+--- 1. 팔루다리움 디자인 (Paludarium Design Trends) ---
+[Core Text]
+팔루다리움 디자인은 수생 환경과 육상 환경을 하나의 생생한 전시 공간에 통합하는 아쿠아스케이핑과 테라스케이핑의 결합으로 트렌드가 형성되고 있습니다. 다양한 스타일이 인기 있으며, 강둑 (Riverbank), 폭포 (Waterfall), 열대 우림 (Tropical Rainforest), 맹그로브 (Mangrove) 스타일 등이 주요 디자인 피처로 활용됩니다. 하드스케이프 (유목, 용암석), 적절한 기질 (수생/육상 구분), 수류 및 미스트 시스템, 다양한 식물 (음성수초, 부세, 이끼류)의 배치가 핵심 요소입니다.
+
+[Image Metadata & Focus]
+- Keywords/Tags: #Paludarium #Aquaterrarium #RiverbankStyle #WaterfallTerrarium #MangroveRoots
+- Visual Style: Naturalistic transition, high-humidity gradient, dense foliage, hardscape-heavy aesthetics.
+- Dominant Elements: Driftwood roots, lava rocks, moss walls, emergent plants, mist/fog effects.
+
+--- 2. 희귀 파충류 사육장 환경 (Rare Reptile Terrarium Environment) ---
+[Core Text]
+희귀 파충류 사육장은 단순히 미적인 부분을 넘어 타겟 생물종의 실제 서식지를 완벽히 재현하는 '바이오액티브(Bioactive)' 셋업이 필수적인 트렌드입니다. 톡토기 및 등각류(청소부 역할)와 살아있는 식물, 배수층을 활용해 자정 작용이 가능한 생태계를 구축합니다. 환경에 따라 습계(정글), 반습계/반건계(숲), 건계(사막)로 나뉘며, UV 조명, 세밀한 온습도 조절 장치(스마트 테라리움 시스템)가 통합되어 개체의 건강을 유지합니다.
+
+[Image Metadata & Focus]
+- Keywords/Tags: #BioactiveVivarium #RareReptiles #CustomTerrarium #NaturalisticHabitat #Herpetoculture
+- Visual Style: Bioactive, self-sustaining, micro-climate controlled, highly textured.
+- Dominant Elements: Cork bark flats/tubes, false bottoms (drainage layers), isopod clean-up crews, specialized LED/UVB lighting, custom natural hides.
+
+--- 3. 플랜테리어 신기술 (Planterior Technology Trends) ---
+[Core Text]
+플랜테리어 분야에서는 단순한 식물 배치를 넘어 IT 및 스마트 기술의 융합이 빠르게 진행되고 있습니다. 레일/타일을 이용해 벽면을 따라 자유롭게 이동 가능한 '움직이는 타일 플랜테리어 시스템', 자동 급수 및 습도/광량을 조절하며 앱과 연동되는 '스마트 화분/월', 그리고 장기적으로 AI가 식물의 질병을 진단하고 성장을 관리하는 'AI 기반 정원 관리 시스템' 등이 핵심 기술로 부상하고 있습니다.
+
+[Image Metadata & Focus]
+- Keywords/Tags: #SmartPlanterior #TechMeetsNature #MovingTilePlanterior #VerticalGarden #AIPlantCare
+- Visual Style: Modern tech-integrated, modular, sleek & space-efficient vertical greenery.
+- Dominant Elements: IoT smart sensors, modular green walls, mobile app monitoring interfaces, automated misting/watering systems, clean minimalist planters.
